@@ -28,7 +28,7 @@ chain.
 | Magnet | 3.5.0 | MIT | https://github.com/Clipy/Magnet |
 | Sauce | 2.5.0 | MIT | https://github.com/Clipy/Sauce |
 | Screeen | 2.1.0 | MIT | https://github.com/Clipy/Screeen |
-| Sparkle | 2.9.2 | MIT (with bundled components under their own terms) | https://github.com/sparkle-project/Sparkle |
+| Sparkle | 2.11.0 | MIT (with bundled components under their own terms) | https://github.com/sparkle-project/Sparkle |
 | sqlite-data (SQLiteData) | 1.6.2 | MIT | https://github.com/pointfreeco/sqlite-data |
 | swift-structured-queries | 0.31.1 | MIT | https://github.com/pointfreeco/swift-structured-queries |
 | swift-sharing | 2.8.0 | MIT | https://github.com/pointfreeco/swift-sharing |
