@@ -27,7 +27,7 @@ Clipy（macOS 用クリップボードマネージャ、ClipMenu の後継）を
 - **入力（`PasteService`/`HotKeyService`/`AccessibilityService`/`ExcludeAppService`）**: Magnet でグローバルホットキー、Sauce でレイアウト非依存キーコード、`CGEvent` で Cmd+V 注入（Accessibility 必須）。除外アプリは前面アプリ判定＋1Password owner type のみ（しかもユーザーが除外リストに追加した時だけ）。`org.nspasteboard.*` マーカーは**未対応**。
 - **設定/スニペット**: XIB の 7 ペイン（General/Menu/Type/ExcludeApp/Shortcuts/Updates/Beta）が UserDefaults に Cocoa Bindings 直結。スニペット編集は `NSOutlineView` + SQLiteData（`SnippetRepository`）、AEXML で XML 入出力。
 - **永続化/DI**: `AppEnvironment.current`（レガシー static）と swift-dependencies の二重 DI。履歴用 SQLite テーブル（`pasteboardHistories`/assets/thumbnail）は V1 マイグレーションで作成済みだが**未使用**。Realm→SQLite の**データ移行は未実装**。
-- **配布/更新**: Developer ID、`LSUIElement=true`。Sparkle 2.9.2（EdDSA `SUPublicEDKey`）。Info.plist にレガシー DSA key（`SUPublicDSAKeyFile`）が残るが Sparkle 2 は無視（実害無し＝除去のみ）。**Hardened Runtime / entitlements は未設定**（このままでは notarization 不可）。
+- **配布/更新**: Developer ID、`LSUIElement=true`。Sparkle 2.11.0（EdDSA `SUPublicEDKey`）。Info.plist にレガシー DSA key（`SUPublicDSAKeyFile`）が残るが Sparkle 2 は無視（実害無し＝除去のみ）。**Hardened Runtime / entitlements は未設定**（このままでは notarization 不可）。
 
 主要なリスク（リライトで解消すべきもの）: 全 NSMenu の毎回再構築による負荷、不安定な dedupe ハッシュ、平文保存、非セキュア unarchive、Realm スレッド拘束 + `try!`、データ移行の欠如。
 
