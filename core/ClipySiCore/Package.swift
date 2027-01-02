@@ -23,8 +23,8 @@ let coreBinary: Target = FileManager.default.fileExists(atPath: localXCFramework
         name: "ClipySiCoreFFI",
         // The core is open source: https://github.com/ClipySi/clipy-si-core
         // Assets are built, attested, and published by that repository's tag-driven CI.
-        url: "https://github.com/ClipySi/clipy-si-core/releases/download/v0.3.0/ClipySiCoreFFI.xcframework.zip",
-        checksum: "3a7a91ef969e1a5c5462f81ae7d565890568fe98465d5c9b32fffb3c79912010"
+        url: "https://github.com/ClipySi/clipy-si-core/releases/download/v0.3.1/ClipySiCoreFFI.xcframework.zip",
+        checksum: "6541f7c69d291c503728730e8a42653f5ffe6220d7c894b1204b49289131ed11"
     )
 
 let package = Package(
