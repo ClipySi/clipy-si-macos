@@ -39,7 +39,8 @@ chain.
 | swift-clocks | 1.0.6 | MIT | https://github.com/pointfreeco/swift-clocks |
 | combine-schedulers | 1.2.0 | MIT | https://github.com/pointfreeco/combine-schedulers |
 | swift-perception | 2.0.10 | MIT | https://github.com/pointfreeco/swift-perception |
-| xctest-dynamic-overlay | 1.9.0 | MIT | https://github.com/pointfreeco/xctest-dynamic-overlay |
+| swift-issue-reporting | 2.1.2 | MIT | https://github.com/pointfreeco/swift-issue-reporting |
+| xctest-dynamic-overlay | 1.13.1 | MIT | https://github.com/pointfreeco/xctest-dynamic-overlay |
 | swift-snapshot-testing | 1.19.2 | MIT | https://github.com/pointfreeco/swift-snapshot-testing |
 | swift-collections | 1.5.1 | Apache-2.0 with Runtime Library Exception | https://github.com/apple/swift-collections |
 | swift-syntax | 603.0.1 | Apache-2.0 with Runtime Library Exception | https://github.com/swiftlang/swift-syntax |
