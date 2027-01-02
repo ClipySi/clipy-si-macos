@@ -1,0 +1,26 @@
+name: Feature request / 要望
+description: Suggest a new feature or an improvement. / 新機能や改善の提案
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        English and Japanese are both welcome. This issue is public, so please leave out real clipboard contents.
+        日本語でもどうぞ。この Issue は公開されるため、実際のクリップボードの内容は書かないでください。
+  - type: textarea
+    id: problem
+    attributes:
+      label: What are you trying to do? / やりたいこと・困っていること
+      description: The situation matters more than the solution. / 解決策よりも、どんな場面で困るかを教えてください。
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: What would you like ClipySi to do? / ClipySi にどう動いてほしいですか
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Current workaround, or how other apps do it / 今の回避策や他のアプリでの例

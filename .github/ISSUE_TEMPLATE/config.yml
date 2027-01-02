@@ -1,0 +1,6 @@
+# 空の Issue を無効にし、秘密情報の注意書きを必ず通るようにする
+blank_issues_enabled: false
+contact_links:
+  - name: Security vulnerability / 脆弱性の報告
+    url: https://github.com/ClipySi/clipy-si-macos/security/advisories/new
+    about: Report privately. Please do not open a public issue. / 非公開で報告してください。

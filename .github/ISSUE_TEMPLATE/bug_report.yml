@@ -1,0 +1,81 @@
+name: Bug report / 不具合報告
+description: Something in ClipySi does not work as expected. / ClipySi が期待どおりに動かない
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for the report. English and Japanese are both welcome. / 日本語でもどうぞ。
+
+        **This issue is public.** Do not paste real clipboard contents, passwords, or tokens, and check screenshots for them too.
+        **この Issue は公開されます。** 実際のクリップボードの内容、パスワード、トークンは貼らないでください。スクリーンショットへの写り込みにもご注意ください。
+
+        For vulnerabilities, follow the [Security Policy](https://github.com/ClipySi/clipy-si-macos/blob/main/SECURITY.md) instead. / 脆弱性はセキュリティポリシーの手順で報告してください。
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened? / 何が起きましたか
+      description: Include what you expected instead. / 期待していた動作も書いてください。
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce / 再現手順
+      placeholder: |
+        1.
+        2.
+        3.
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area / 該当する機能
+      options:
+        - Clipboard history / 履歴
+        - Panel or menu bar / パネル・メニューバー
+        - Paste or hotkeys / 貼り付け・ホットキー
+        - Snippets / スニペット
+        - Settings / 設定
+        - Install or update / インストール・更新
+        - Other or not sure / その他・不明
+    validations:
+      required: true
+  - type: input
+    id: app-version
+    attributes:
+      label: ClipySi version / ClipySi のバージョン
+      description: Shown in the About window. / 「ClipySi について」に表示されます。
+      placeholder: "1.2.1"
+    validations:
+      required: true
+  - type: input
+    id: macos-version
+    attributes:
+      label: macOS version / macOS のバージョン
+      placeholder: "15.5"
+    validations:
+      required: true
+  - type: dropdown
+    id: arch
+    attributes:
+      label: Mac type / Mac の種類
+      options:
+        - Apple Silicon
+        - Intel
+    validations:
+      required: true
+  - type: dropdown
+    id: install
+    attributes:
+      label: Installed from / 入手方法
+      options:
+        - DMG (GitHub Releases)
+        - Homebrew
+        - Built from source / ソースからビルド
+  - type: textarea
+    id: extra
+    attributes:
+      label: Anything else? / 補足
+      description: The app you were pasting into, other clipboard tools, screenshots, and so on. / 貼り付け先のアプリ、併用中のクリップボードツール、スクリーンショットなど。
